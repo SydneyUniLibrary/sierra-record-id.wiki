@@ -1,5 +1,3 @@
-= Detection logic
-
 `detect` detects the form of the record id as follows (in order, after trimming whitespace):
 
 . If the form starts with `.`, then it is a record key and `detect` calls `detectRecordKeyStrength`.
