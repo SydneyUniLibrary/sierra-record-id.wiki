@@ -17,6 +17,7 @@
 . `detectRecordKeyStrength` strips that off any virtual record part (like `@abcde`), any initial period,
   and the record type character.
 . If what's left ends in `x`, then the record key is strong.
-. If what's left is a string of 8 digits, then the record key is strong.
 . If what's left is a string of 6 digits, then the record key is weak.
-. Otherwise the record key is ambiguous.
+. If what's left is a string of 7 digits, then the record key is ambiguous.
+. If what's left is a string of 8 digits, then the record key is strong.
+. Otherwise the record key is actually invalid.
