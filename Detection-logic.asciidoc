@@ -1,12 +1,12 @@
 `detect` detects the form of the record id as follows (in order, after trimming whitespace):
 
-. If the form starts with `.`, then it is a record key and `detect` calls `detectRecordKeyStrength`.
-. If the form starts with `https://` and contains `/v4/`, then it is an absolute v4 API URL.
-. If the form starts with `v4/`, then it is a relative v4 API URL.
-. If the form starts with a letter, then it is a record key and `detect` calls `detectRecordKeyStrength`.
-. If the form is a string 12 or more digits, then it is a database id.
-. If the from starts with a digit, then it is a record number.
-. Otherwise the form is unknown.
+. If the id starts with `.`, then it is a record key and `detect` calls `detectRecordKeyStrength`.
+. If the id starts with `https://` and contains `/v4/`, then it is an absolute v4 API URL.
+. If the id starts with `v4/`, then it is a relative v4 API URL.
+. If the id starts with a letter, then it is a record key and `detect` calls `detectRecordKeyStrength`.
+. If the id is a string 12 or more digits, then it is a database id.
+. If the id starts with a digit, then it is a record number.
+. Otherwise the form of the record id is unknown.
 
 
 
