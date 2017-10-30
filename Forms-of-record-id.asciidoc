@@ -10,8 +10,6 @@ ifdef::env-github[]
 endif::[]
 
 
-= Forms of record id
-
 toc::[]
 
 
