@@ -1,4 +1,4 @@
-`detect` detects the form of the record id as follows (in order, after trimming whitespace):
+`detect` detects the kind of the record id as follows (in order, after trimming whitespace):
 
 . If the id starts with `.`, then it is a record key and `detect` calls `detectRecordKeyStrength`.
 . If the id starts with `https://` and contains `/v4/`, then it is an absolute v4 API URL.
@@ -6,7 +6,7 @@
 . If the id starts with a letter, then it is a record key and `detect` calls `detectRecordKeyStrength`.
 . If the id is a string 12 or more digits, then it is a database id.
 . If the id starts with a digit, then it is a record number.
-. Otherwise the form of the record id is unknown.
+. Otherwise the kind of the record id is unknown.
 
 
 
